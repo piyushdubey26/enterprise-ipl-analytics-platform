@@ -1,0 +1,3 @@
+Power BI Template Placeholder File.
+Import the schema and custom theme from dashboard/theme.json to start building.
+See docs/PowerBI_setup.md for Postgres connection details.

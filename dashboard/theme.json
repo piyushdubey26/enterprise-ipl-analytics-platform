@@ -1,0 +1,70 @@
+{
+  "name": "IPL Slate Analytics",
+  "dataColors": [
+    "#FFC107", 
+    "#1E88E5", 
+    "#00E676", 
+    "#E53935", 
+    "#8E24AA", 
+    "#00ACC1", 
+    "#D81B60", 
+    "#3949AB"
+  ],
+  "background": "#0F172A",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#FFC107",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#1E293B" } },
+            "transparency": 10
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#334155" } },
+            "radius": 10
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": { "solid": { "color": "#1E293B" } },
+            "foreground": { "solid": { "color": "#94A3B8" } }
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI, Inter"
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFC107" } },
+            "fontSize": 24,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "cardTitle": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

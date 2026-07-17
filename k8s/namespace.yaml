@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ipl-analytics
+  labels:
+    environment: production
+    app: ipl-platform

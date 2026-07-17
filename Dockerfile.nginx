@@ -1,0 +1,14 @@
+FROM nginx:alpine
+
+# Remove default server config
+RUN rm /etc/nginx/conf.d/default.conf
+
+# Copy custom nginx.conf configuration
+COPY nginx.conf /etc/nginx/nginx.conf
+
+# Create standard mock landing index file for static web assets
+RUN echo "<h1>IPL Analytics Platform - Executive Frontend Static Build</h1>" > /usr/share/nginx/html/index.html
+
+EXPOSE 80
+
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  # 1. Prometheus self-scraping
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # 2. FastAPI Web App REST API gateway targets
+  - job_name: 'ipl-backend-api'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['backend:8000']
